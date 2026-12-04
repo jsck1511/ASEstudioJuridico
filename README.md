@@ -1,14 +1,12 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner"/>
-</div>
+# A.S Estudio Jurídico
 
-## Run Locally
+Landing page del estudio jurídico especializado en accidentes de tránsito.
 
-**Prerequisites:**  Node.js
+## Desarrollo
 
+1. `npm install`
+2. `npm run dev`
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Build
+
+`npm run build`
